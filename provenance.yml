@@ -11,6 +11,12 @@ artifacts:
   capabilities/service-cloud-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/service-cloud-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -22,6 +28,9 @@ artifacts:
     evidence: declared in the artifact
   conventions/service-cloud-conventions.yml:
     method: searched
+    evidence: declared in the artifact
+  data-license/service-cloud-data-license.yml:
+    method: harvested
     evidence: declared in the artifact
   data-model/service-cloud-data-model.yml:
     method: derived
@@ -44,6 +53,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -53,7 +65,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -119,6 +131,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/service-cloud-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -168,6 +183,9 @@ artifacts:
   plans/service-cloud-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/service-cloud-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/service-cloud-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
