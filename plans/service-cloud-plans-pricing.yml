@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://www.salesforce.com/service/pricing/?bc=OTH
+name: Salesforce Service Cloud APIs API Plans
 sources:
 - https://www.salesforce.com/service/pricing/?bc=OTH
 - https://www.salesforce.com/service/pricing/
@@ -79,7 +80,7 @@ rate_limit_statements:
 - Next Best Action 5k requests per user per month
 - Flow Builder 5 flows per org
 x-canonical:
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - seat
